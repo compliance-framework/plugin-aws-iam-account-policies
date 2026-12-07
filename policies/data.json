@@ -1,0 +1,6 @@
+{
+  "root_usage_lookback_days": 90,
+  "min_password_length": 14,
+  "password_reuse_prevention": 24,
+  "required_password_character_classes": []
+}
